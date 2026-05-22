@@ -1,4 +1,7 @@
-﻿namespace Dsw2026Ej11.Tests;
+﻿using Dsw2026Ej11.Collections;
+using Dsw2026Ej11.Domain;
+
+namespace Dsw2026Ej11.Tests;
 
 
 internal class Ejemplos
@@ -11,6 +14,20 @@ internal class Ejemplos
     //Eliminar el primer elemento de la lista y listar por consola los alumnos
     public static void EjemploList()
     {
+        Alumno al1 = new Alumno(101, "Juan Perez", 8.5);
+        Alumno al2 = new Alumno(102, "Maria Rodriguez", 9.2);
+        Alumno al3 = new Alumno(103, "Lucas Gomez", 6.8);
+
+        CasoList.AgregarAlumno(al1);
+        CasoList.AgregarAlumno(al2);
+        CasoList.AgregarAlumno(al3);
+        CasoList.MostrarAlumnos();
+        CasoList.BuscarAlumno("Maria Rodriguez");
+        CasoList.BuscarAlumno("Ana Lopez");
+        CasoList.EliminarAlumno(al2);
+        CasoList.MostrarAlumnos();
+        CasoList.EliminarEnPosicion(0);
+        CasoList.MostrarAlumnos();
 
     }
 
